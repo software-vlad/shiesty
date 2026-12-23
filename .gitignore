@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Tor runtime state (may contain sensitive paths/configs)
+tor_data/
+tor_configs/
+*.log
+supervisor.log
+tunnel.log
+
+# macOS / OS
+.DS_Store
+Thumbs.db
+
+# Secrets — never track
+credentials.json
+proton-recovery-phrase.pdf
+*.env
+.env
+secrets*
+*.key
+*.pem
+*.pfx
